@@ -32,7 +32,7 @@
 | **Selected Work** | CHiPS healthcare BI, Local dbt/Airflow ELT, 5G Diffusion, Medicine Matrix | [Explore →](https://rishi-th219.github.io/portfolio/#work) |
 | **Capabilities & SQL** | Kimball modeling, Power BI & DAX, ELT pipelines + Live In-Browser SQL Sandbox | [Inspect →](https://rishi-th219.github.io/portfolio/#services) |
 | **Engineering Process** | Four-stage workflow: Discover & Ingest → Reconcile & Model → Quantify → Scale | [View Process →](https://rishi-th219.github.io/portfolio/#process) |
-| **Credentials & Resumes** | IIIT Naya Raipur M.Tech 7.90, Amity B.Tech 7.71, & 7 ATS Resume tracks | [Preview →](https://rishi-th219.github.io/portfolio/#credentials) |
+| **Credentials & Resumes** | IIIT Naya Raipur M.Tech 7.90, Amity B.Tech 7.71, & 8 ATS Resume tracks | [Preview →](https://rishi-th219.github.io/portfolio/#credentials) |
 
 ---
 
